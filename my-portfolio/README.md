@@ -1,5 +1,15 @@
 # React + Vite
 
+## Portfolio project content
+
+Project cards are maintained in [Projects.tsx](src/components/Projects.tsx).
+SafeRide, ShelfWise, CareGrid SA and NoluForge Dashboard include short case
+studies covering the problem, personal contribution, technical decisions and
+results, based on their repository documentation and contribution histories.
+Cards with case studies are featured; the remaining projects are revealed by the
+"More projects" button. Describe implemented features accurately and add impact
+metrics only when supported by evidence.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
