@@ -10,7 +10,7 @@ type Waypoint = {
 const WAYPOINTS: Waypoint[] = [
   { 
     year: 'Present', 
-    title: 'Freelance Developer — NoluForge',
+    title: 'Freelance Developer',
     desc: 'Building websites and systems for clients, from responsive interfaces to full-stack applications that support their business needs.'
   },
   {

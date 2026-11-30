@@ -1,5 +1,4 @@
 import React, { useState } from 'react'
-import motion from '../utils/motion'
 
 type Project = {
   id: string
@@ -114,24 +113,8 @@ const PROJECTS: Project[] = [
 ]
 
 const ProjectCard: React.FC<{ p: Project }> = ({ p }) => {
-  const [tilt, setTilt] = useState({ rx: 0, ry: 0 })
-
-  const onMove = (e: React.MouseEvent) => {
-    const rect = (e.currentTarget as HTMLElement).getBoundingClientRect()
-    const x = e.clientX - rect.left
-    const y = e.clientY - rect.top
-    const rx = -(y - rect.height / 2) / 18
-    const ry = (x - rect.width / 2) / 18
-    setTilt({ rx, ry })
-  }
-
-  const reset = () => setTilt({ rx: 0, ry: 0 })
-
   return (
-    <motion.div
-      onMouseMove={onMove}
-      onMouseLeave={reset}
-      style={{ transform: `perspective(900px) rotateX(${tilt.rx}deg) rotateY(${tilt.ry}deg)` }}
+    <div
       className="flex flex-col justify-between bg-gradient-to-br from-[#07060b] to-[#080512] border border-gray-800 rounded-xl p-6 shadow-neon hover:shadow-xl transition-shadow duration-300"
     >
       <div>
@@ -171,18 +154,18 @@ const ProjectCard: React.FC<{ p: Project }> = ({ p }) => {
       {(p.liveUrl || p.githubUrl) && (
         <div className="mt-6 pt-4 border-t border-gray-800/50 flex flex-wrap gap-x-5 gap-y-3">
           {p.liveUrl && (
-            <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" aria-label={`Live demo of ${p.title}`} className="text-sm font-medium text-purple-400 hover:text-purple-300 transition-colors">
+            <a href={p.liveUrl} aria-label={`Live demo of ${p.title}`} className="text-sm font-medium text-purple-400 hover:text-purple-300 transition-colors">
               Live Demo <span aria-hidden="true">→</span>
             </a>
           )}
           {p.githubUrl && (
-            <a href={p.githubUrl} target="_blank" rel="noopener noreferrer" aria-label={`${p.title} on GitHub`} className="text-sm font-medium text-purple-400 hover:text-purple-300 transition-colors">
+            <a href={p.githubUrl} aria-label={`${p.title} on GitHub`} className="text-sm font-medium text-purple-400 hover:text-purple-300 transition-colors">
               GitHub <span aria-hidden="true">→</span>
             </a>
           )}
         </div>
       )}
-    </motion.div>
+    </div>
   )
 }
 
