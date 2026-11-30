@@ -10,8 +10,13 @@ type Waypoint = {
 const WAYPOINTS: Waypoint[] = [
   { 
     year: 'Present', 
-    title: 'Founder & Lead Engineer — Noluforge', 
-    desc: 'Architecting full-stack web applications and robust systems for small-to-medium businesses. Managing end-to-end digital transformations, including responsive UI/UX designs, core functional systems development, and complete online presence setups to position clients for strategic market growth.' 
+    title: 'Founder & Freelance Developer — NoluForge',
+    desc: 'Building websites and systems for clients, from responsive interfaces to full-stack applications that support their business needs.'
+  },
+  {
+    year: '2026',
+    title: "Valedictorian — Tech4Dev Women's Fellowship",
+    desc: "Named valedictorian of the Tech4Dev Women's Fellowship Class of 2026."
   },
   { 
     year: 'May 2026', 
