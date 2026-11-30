@@ -90,8 +90,8 @@ const Hero: React.FC<HeroProps> = () => {
           </motion.div>
 
           <p className="mt-6 text-lg text-gray-300">
-            I'm a full-stack developer building practical websites and systems for businesses and communities.
-            Through NoluForge, I work with clients to turn their ideas into useful digital solutions.
+            I'm a junior software engineer building practical full-stack applications for businesses and communities.
+            I use AI-assisted development alongside thoughtful problem-solving to turn ideas into useful solutions.
           </p>
           <p className="mt-3 text-sm font-medium text-emerald">
             Tech4Dev Women's Fellowship Valedictorian, Class of 2026

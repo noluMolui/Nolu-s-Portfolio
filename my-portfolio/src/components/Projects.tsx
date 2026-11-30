@@ -14,7 +14,6 @@ type Project = {
   }
   liveUrl?: string
   githubUrl?: string
-  walkthroughUrl?: string
 }
 
 
@@ -46,7 +45,6 @@ const PROJECTS: Project[] = [
     tags: ['React', 'TypeScript', 'Supabase', 'PostgreSQL'],
     githubUrl: 'https://github.com/noluMolui/Shelfwise',
     liveUrl: 'https://shelfwise-psi.vercel.app/',
-    walkthroughUrl: 'https://www.loom.com/share/fd06e8fbb5814664956c5623e8c3bb7a',
   },
   {
     id: 'caregrid',
@@ -170,7 +168,7 @@ const ProjectCard: React.FC<{ p: Project }> = ({ p }) => {
         </div>
       </div>
 
-      {(p.liveUrl || p.githubUrl || p.walkthroughUrl) && (
+      {(p.liveUrl || p.githubUrl) && (
         <div className="mt-6 pt-4 border-t border-gray-800/50 flex flex-wrap gap-x-5 gap-y-3">
           {p.liveUrl && (
             <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" aria-label={`Live demo of ${p.title}`} className="text-sm font-medium text-purple-400 hover:text-purple-300 transition-colors">
@@ -180,11 +178,6 @@ const ProjectCard: React.FC<{ p: Project }> = ({ p }) => {
           {p.githubUrl && (
             <a href={p.githubUrl} target="_blank" rel="noopener noreferrer" aria-label={`${p.title} on GitHub`} className="text-sm font-medium text-purple-400 hover:text-purple-300 transition-colors">
               GitHub <span aria-hidden="true">→</span>
-            </a>
-          )}
-          {p.walkthroughUrl && (
-            <a href={p.walkthroughUrl} target="_blank" rel="noopener noreferrer" aria-label={`${p.title} video walkthrough`} className="text-sm font-medium text-purple-400 hover:text-purple-300 transition-colors">
-              Walkthrough <span aria-hidden="true">→</span>
             </a>
           )}
         </div>
